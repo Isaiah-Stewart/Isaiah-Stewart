@@ -11,7 +11,7 @@ recommending a policy.
 
 ## Engagements
 
-Exercised in: Individual Research Paper (brief, drafts and paper linked here as each is committed)
+Exercised in: `docs/briefs/2026-11-29-research-brief.md`
 
 ## Related documents
 
