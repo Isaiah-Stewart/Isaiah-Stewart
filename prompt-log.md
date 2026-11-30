@@ -529,3 +529,13 @@ to my uploaded `stage_1_3_reflection.md`.
 **Where AI was wrong, and how I caught it:** AI's chat explanation put mesclun's MC peak at bed 12, and Claude Code wrote the chart note and spec §6.1 claiming carrot and mesclun MC "never reach" price when building the workbook. Checking the `2_Schedules` MC columns showed mesclun peaks at bed 13 ($2,988.40 vs. $2,939.98 at bed 12) and both crops cross price on owner-rate hours (beds 7–13 for mesclun; 11–16 for carrots), so I corrected Figure 2's explanation.
 
 **What I would do differently:** Next time, I will check raw `2_Schedules` columns and Solver's constraint table before trusting chart notes or AI summaries. I would also check diminishing labor returns at the brief stage—the exact gap I explained in analysis §5.
+
+---
+
+## 2026-11-29 (research brief)
+
+**What I asked:** Commit my research brief unchanged and point the economic-research README's
+"Exercised in:" line at it.
+
+**What was produced:** My brief created as `docs/briefs/2026-11-29-research-brief.md`, and that
+one "Exercised in:" line in `capabilities/economic-research/README.md` edited to point to it.
