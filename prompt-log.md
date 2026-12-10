@@ -539,3 +539,15 @@ to my uploaded `stage_1_3_reflection.md`.
 
 **What was produced:** My brief created as `docs/briefs/2026-11-29-research-brief.md`, and that
 one "Exercised in:" line in `capabilities/economic-research/README.md` edited to point to it.
+
+---
+
+## 2026-12-09 (research spec)
+
+**What I asked:** Commit my research spec unchanged and add it to the economic-research
+README's Contents table.
+
+**What was produced:** My spec created as `capabilities/economic-research/spec.md`, and
+`capabilities/economic-research/README.md` edited: a Contents row added for `spec.md` and the
+README's own Status updated from "Scaffolded; brief and spec not yet written" to "Brief and
+spec written".
