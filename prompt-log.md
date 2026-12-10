@@ -567,6 +567,17 @@ tool. The figure files are the copies I pasted into the chat, not the original d
 
 ---
 
+## 2026-12-09 (research paper draft v5)
+
+**What I asked:** Add my v5 research paper draft to `drafts/`, unchanged.
+
+**What was produced:** My v5 draft committed unchanged as `drafts/2026-12-09-draft-v5.md`, a text
+copy of my Word file with the two figure images replaced by their alt text. Claude was told the
+filename was not specified; `2026-12-09-draft-v5.md` was chosen because `drafts/2026-12-09-draft.md`
+already existed. No figures were added in this session.
+
+---
+
 ## 2026-12-09 (research paper draft v4 and figures)
 
 **What I asked:** Add my v4 draft to `drafts/` and the two new figures to `figures/`, unchanged,
