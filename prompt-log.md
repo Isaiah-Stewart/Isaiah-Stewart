@@ -564,3 +564,14 @@ figures committed as `figures/figure-1-hawaii-coffee-harvest-trend.png` and
 `figures/figure-2-pass-through-illustrative.png`. Claude did not write the draft text: I wrote
 it, and an AI tool suggested wording or edits that I accepted. The figures were built by an AI
 tool. The figure files are the copies I pasted into the chat, not the original downloads.
+
+---
+
+## 2026-12-09 (research paper draft v5)
+
+**What I asked:** Add my v5 research paper draft to `drafts/`, unchanged.
+
+**What was produced:** My v5 draft committed unchanged as `drafts/2026-12-09-draft-v5.md`, a text
+copy of my Word file with the two figure images replaced by their alt text. Claude was told the
+filename was not specified; `2026-12-09-draft-v5.md` was chosen because `drafts/2026-12-09-draft.md`
+already existed. No figures were added in this session.
