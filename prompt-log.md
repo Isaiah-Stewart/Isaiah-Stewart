@@ -575,3 +575,16 @@ tool. The figure files are the copies I pasted into the chat, not the original d
 copy of my Word file with the two figure images replaced by their alt text. Claude was told the
 filename was not specified; `2026-12-09-draft-v5.md` was chosen because `drafts/2026-12-09-draft.md`
 already existed. No figures were added in this session.
+
+---
+
+## 2026-12-09 (research paper figures)
+
+**What I asked:** Add my two final research paper figures to `figures/`.
+
+**What was produced:** The two figure images from my v5 draft committed unchanged as
+`figures/figure-1-hawaii-coffee-harvest-trend-v4.png` and
+`figures/figure-2-supply-cap-and-cost-breakeven.png`. Claude chose these filenames because none
+were specified; the existing `figure-1-hawaii-coffee-harvest-trend.png` and
+`figure-2-pass-through-illustrative.png` are older versions and were left untouched. The images
+are extracted from my Word file.
