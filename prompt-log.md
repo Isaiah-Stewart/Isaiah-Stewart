@@ -601,3 +601,18 @@ buyers would pay at least $34 for a 51% blend, but §2's 72% paying no more than
 0.61 lb green per lb of bag, which gives about 3.3–4.9 million lb (10% rule: about 17–25, not
 20–30); (3) Panel A shows 3.5× where 0.70 × 5.1 = 3.57; (4) 17.8 / 28.5 is a 37.5% decline,
 labeled 37%; (5) Panel A's $22 price point is not sourced in the text.
+
+---
+
+## 2026-12-10 (final research paper)
+
+**What I asked:** Add my final paper PDF at `analysis/research-paper.pdf` unchanged, and point the
+economic-research README's "Exercised in:" line to the brief, the drafts and the paper.
+
+**What was produced:** My paper committed byte-identical to my upload as
+`analysis/research-paper.pdf` (8 pages), and the one "Exercised in:" line in
+`capabilities/economic-research/README.md` edited to name the brief, the three drafts
+(`2026-12-09-draft.md`, `-v4.md`, `-v5.md`) and the paper. Before that, `main` (with the v5 draft)
+was merged into this branch so the unmerged v4 draft and figures could go in the same pull request;
+the `prompt-log.md` conflict was resolved by keeping `main`'s log unchanged and placing the v4 entry
+after the v5 entry. Claude Code did not write or edit any paper text.
