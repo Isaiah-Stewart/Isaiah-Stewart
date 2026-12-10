@@ -7,7 +7,8 @@ recommending a policy.
 
 | File | What it is | Status |
 |------|-----------|--------|
-| `README.md` | This file | Scaffolded; brief and spec not yet written |
+| `README.md` | This file | Brief and spec written |
+| `spec.md` | The research specification | Written; verification rows pending (D1, D5, D6) |
 
 ## Engagements
 
