@@ -551,3 +551,16 @@ README's Contents table.
 `capabilities/economic-research/README.md` edited: a Contents row added for `spec.md` and the
 README's own Status updated from "Scaffolded; brief and spec not yet written" to "Brief and
 spec written".
+
+---
+
+## 2026-12-09 (research paper draft and figures)
+
+**What I asked:** Add my 2026-12-09 research paper draft to `drafts/` and my two figures to
+`figures/`, unchanged.
+
+**What was produced:** My draft committed unchanged as `drafts/2026-12-09-draft.md`, and the two
+figures committed as `figures/figure-1-hawaii-coffee-harvest-trend.png` and
+`figures/figure-2-pass-through-illustrative.png`. Claude did not write the draft text: I wrote
+it, and an AI tool suggested wording or edits that I accepted. The figures were built by an AI
+tool. The figure files are the copies I pasted into the chat, not the original downloads.
