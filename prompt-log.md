@@ -564,3 +564,29 @@ figures committed as `figures/figure-1-hawaii-coffee-harvest-trend.png` and
 `figures/figure-2-pass-through-illustrative.png`. Claude did not write the draft text: I wrote
 it, and an AI tool suggested wording or edits that I accepted. The figures were built by an AI
 tool. The figure files are the copies I pasted into the chat, not the original downloads.
+
+---
+
+## 2026-12-09 (research paper draft v4 and figures)
+
+**What I asked:** Add my v4 draft to `drafts/` and the two new figures to `figures/`, unchanged,
+and review v4 against sources.
+
+**What was produced:** My draft committed unchanged as `drafts/2026-12-09-draft-v4.md`, and the
+figures as `figures/figure-1-hawaii-coffee-harvest-trend-v4.png` and
+`figures/figure-2-supply-cap-break-even.png` (new names, so the first draft's figures are kept;
+the files are the copies I pasted into the chat). I wrote the text and set the cost-model
+inputs; Claude (claude.ai chat) suggested edits, checked arithmetic, and generated both figures
+from my numbers. Claude Code did not write any draft text.
+
+**Review:** Claude Code recomputed every calculation in v4 from the inputs it states. It could
+not check any figure against its original source: the session's network blocked
+`hdoa.hawaii.gov`, `www.nass.usda.gov` and `www.ecfr.gov`, so GUILD (2023), USDA NASS, 27 C.F.R.
+§ 4.25 and the CDFA crush report remain unverified.
+
+**What was wrong and how it was caught:** Recomputing found: (1) §3 says about 20% of mainland
+buyers would pay at least $34 for a 51% blend, but §2's 72% paying no more than $33.99 implies
+28%; (2) the supply cap of 3.9–5.9 million lb divides green Kona by 0.51, while Panel B uses
+0.61 lb green per lb of bag, which gives about 3.3–4.9 million lb (10% rule: about 17–25, not
+20–30); (3) Panel A shows 3.5× where 0.70 × 5.1 = 3.57; (4) 17.8 / 28.5 is a 37.5% decline,
+labeled 37%; (5) Panel A's $22 price point is not sourced in the text.
