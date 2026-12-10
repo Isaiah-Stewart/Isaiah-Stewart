@@ -12,7 +12,7 @@ recommending a policy.
 
 ## Engagements
 
-Exercised in: `docs/briefs/2026-11-29-research-brief.md`
+Exercised in: brief `docs/briefs/2026-11-29-research-brief.md`; drafts `drafts/2026-12-09-draft.md`, `drafts/2026-12-09-draft-v4.md` and `drafts/2026-12-09-draft-v5.md`; final paper `analysis/research-paper.pdf`
 
 ## Related documents
 
