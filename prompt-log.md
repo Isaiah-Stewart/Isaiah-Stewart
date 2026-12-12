@@ -629,3 +629,15 @@ SHA-256 starting `f941e09492e33db3`). Compared with the 2026-12-10 version, the 
 2023–24 crop-loss sentence is attributed to the Kaʻū Coffee Growers Cooperative instead of HDAB,
 with a new reference entry for the cooperative's testimony. Claude Code did not write or edit any
 paper text.
+
+---
+
+## 2026-12-11 (research paper reflection)
+
+**Where AI helped:** AI helped pull key figures from the HDOA/GUILD coffee study and build the two-panel figure on supply contraction, incomplete cost pass-through, and blender exit. I kept control of the core thesis, how the microeconomic argument connects to class concepts, which sections to expand, and what claims to defend or revise.
+
+**Where AI oversimplified or invented something:** AI used illustrative unit-cost and supply-curve parameters rather than verified empirical cost data across blender types to model margin compression. That makes the exact exit-loss numbers illustrative rather than proven, so my conclusion on blender exit rests on the structural mechanism rather than exact dollar losses.
+
+**One AI error I caught, and how I verified it:** Earlier drafts treated a straight 10%-to-51% shift or 100% origin framing as the main debate without clearly grounding Act 198's July 1, 2027 effective date under HRS § 486-120.6. Checking Hawaiʻi's Act 198 text and HDOA labeling guidance confirmed the July 1, 2027 transition to 51%, so I updated the draft and figure labels to anchor that date.
+
+**What I would do differently:** Before generating charts or prose, I will check primary statutory texts, bill histories, and agency reports first so I don't have to rework figure labels later. I will also prompt AI to separate empirical statistics from illustrative model parameters from the start and log every source check as I draft.
