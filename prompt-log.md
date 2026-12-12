@@ -616,3 +616,16 @@ economic-research README's "Exercised in:" line to the brief, the drafts and the
 was merged into this branch so the unmerged v4 draft and figures could go in the same pull request;
 the `prompt-log.md` conflict was resolved by keeping `main`'s log unchanged and placing the v4 entry
 after the v5 entry. Claude Code did not write or edit any paper text.
+
+---
+
+## 2026-12-11 (final research paper replaced)
+
+**What I asked:** Replace `analysis/research-paper.pdf` with my corrected final paper PDF,
+unchanged, as the final paper.
+
+**What was produced:** `analysis/research-paper.pdf` replaced byte-identical to my upload (8 pages,
+SHA-256 starting `f941e09492e33db3`). Compared with the 2026-12-10 version, the text differs in one place: the
+2023–24 crop-loss sentence is attributed to the Kaʻū Coffee Growers Cooperative instead of HDAB,
+with a new reference entry for the cooperative's testimony. Claude Code did not write or edit any
+paper text.
