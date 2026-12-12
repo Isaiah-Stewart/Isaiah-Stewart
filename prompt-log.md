@@ -575,3 +575,57 @@ tool. The figure files are the copies I pasted into the chat, not the original d
 copy of my Word file with the two figure images replaced by their alt text. Claude was told the
 filename was not specified; `2026-12-09-draft-v5.md` was chosen because `drafts/2026-12-09-draft.md`
 already existed. No figures were added in this session.
+
+---
+
+## 2026-12-09 (research paper draft v4 and figures)
+
+**What I asked:** Add my v4 draft to `drafts/` and the two new figures to `figures/`, unchanged,
+and review v4 against sources.
+
+**What was produced:** My draft committed unchanged as `drafts/2026-12-09-draft-v4.md`, and the
+figures as `figures/figure-1-hawaii-coffee-harvest-trend-v4.png` and
+`figures/figure-2-supply-cap-break-even.png` (new names, so the first draft's figures are kept;
+the files are the copies I pasted into the chat). I wrote the text and set the cost-model
+inputs; Claude (claude.ai chat) suggested edits, checked arithmetic, and generated both figures
+from my numbers. Claude Code did not write any draft text.
+
+**Review:** Claude Code recomputed every calculation in v4 from the inputs it states. It could
+not check any figure against its original source: the session's network blocked
+`hdoa.hawaii.gov`, `www.nass.usda.gov` and `www.ecfr.gov`, so GUILD (2023), USDA NASS, 27 C.F.R.
+§ 4.25 and the CDFA crush report remain unverified.
+
+**What was wrong and how it was caught:** Recomputing found: (1) §3 says about 20% of mainland
+buyers would pay at least $34 for a 51% blend, but §2's 72% paying no more than $33.99 implies
+28%; (2) the supply cap of 3.9–5.9 million lb divides green Kona by 0.51, while Panel B uses
+0.61 lb green per lb of bag, which gives about 3.3–4.9 million lb (10% rule: about 17–25, not
+20–30); (3) Panel A shows 3.5× where 0.70 × 5.1 = 3.57; (4) 17.8 / 28.5 is a 37.5% decline,
+labeled 37%; (5) Panel A's $22 price point is not sourced in the text.
+
+---
+
+## 2026-12-10 (final research paper)
+
+**What I asked:** Add my final paper PDF at `analysis/research-paper.pdf` unchanged, and point the
+economic-research README's "Exercised in:" line to the brief, the drafts and the paper.
+
+**What was produced:** My paper committed byte-identical to my upload as
+`analysis/research-paper.pdf` (8 pages), and the one "Exercised in:" line in
+`capabilities/economic-research/README.md` edited to name the brief, the three drafts
+(`2026-12-09-draft.md`, `-v4.md`, `-v5.md`) and the paper. Before that, `main` (with the v5 draft)
+was merged into this branch so the unmerged v4 draft and figures could go in the same pull request;
+the `prompt-log.md` conflict was resolved by keeping `main`'s log unchanged and placing the v4 entry
+after the v5 entry. Claude Code did not write or edit any paper text.
+
+---
+
+## 2026-12-11 (final research paper replaced)
+
+**What I asked:** Replace `analysis/research-paper.pdf` with my corrected final paper PDF,
+unchanged, as the final paper.
+
+**What was produced:** `analysis/research-paper.pdf` replaced byte-identical to my upload (8 pages,
+SHA-256 starting `f941e09492e33db3`). Compared with the 2026-12-10 version, the text differs in one place: the
+2023–24 crop-loss sentence is attributed to the Kaʻū Coffee Growers Cooperative instead of HDAB,
+with a new reference entry for the cooperative's testimony. Claude Code did not write or edit any
+paper text.
